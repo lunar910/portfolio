@@ -168,12 +168,12 @@ const QUEST_EN = {
     results: ['An app I actually use', 'Public code on GitHub'],
   },
   rayneo: {
-    name: 'RAYNEO iO GLASSES', date: 'In preparation', client: 'Personal project', role: 'Idea · Widget design',
-    summary: 'My own widgets on my RayNeo iO smart glasses.',
-    context: 'I use RayNeo iO glasses. I want to add widgets built around my daily life as soon as the official development kit is available.',
-    mission: ['Workout: sets left, rest timer, set confirmed by voice (weight and reps) and saved in La Grotte.', 'Cardio for every sport.', 'Next RER train: starts on its own when I leave home or work, with the travel time, not on weekends.', 'Also: hydration, evening recap, “what’s this song?”.'],
-    results: ['Widgets chosen and mocked up', 'Waiting for the official development kit'],
-    stack: ['RayNeo iO', 'Mockups', 'AI'],
+    name: 'RAYNEO iO GLASSES + RING', date: 'In preparation', client: 'Personal project', role: 'Idea · Architecture · Design',
+    summary: 'Smart glasses + ring combo to control my own features without taking out my phone.',
+    context: 'I use RayNeo iO glasses (green in-lens display, microphones, no camera). The glasses don’t accept other Bluetooth devices, so an Android phone acts as the bridge between a smart ring and the glasses. Inspired by Even Realities’ glasses + ring combo.',
+    mission: ['Ring: 3 taps start audio recording on the glasses, with “REC ON” shown on the lens.', 'Android app (Kotlin): catch the ring in the background and drive the RayNeo AI app.', 'Widgets on the lens, 2–3 lines max: workout (sets, rest, set confirmed by voice and saved in La Grotte), cardio, next RER train automatically on weekdays.', 'Other ideas: ring-controlled teleprompter, voice assistant with short answers, hydration, evening recap.'],
+    results: ['Architecture and features defined', 'Widgets mocked up', 'Ring not bought yet, Android app to build'],
+    stack: ['RayNeo iO', 'Android · Kotlin', 'Bluetooth', 'AI'],
   },
   noxpico: {
     client: 'Personal project — TikTok, with a collaborator', role: 'Co-creator',
