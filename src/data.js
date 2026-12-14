@@ -313,7 +313,7 @@ export const NOX_PICO = {
 export const CONTACT_EMAIL = 'moreaukillian91@gmail.com'
 
 // Adresse publique de ton site (sert au QR code et à l'image de partage). Ex. 'https://killian-moreau.vercel.app'
-export const SITE_URL = ''
+export const SITE_URL = 'https://killian-moreau.vercel.app'
 
 export const CREDITS = {
   disclaimer: "Portfolio fan-made. Le style s'inspire de l'univers graphique des jeux Persona (Atlus / SEGA), sans affiliation, et du thème « Manifeste » du portfolio d'Antoine Benjamin Pierrot. Aucune image, police ou son des jeux n'est utilisé.",
