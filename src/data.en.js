@@ -191,7 +191,7 @@ const TL_EN = [
   ['Assistant coordinator — Hexafret', 'IT department, User Environment team: GLPI migration, tablet renewal, billing, sustainable IT.'],
   ['Nox & Pico launch', 'Pixel-art TikTok channel, with a collaborator.'],
   ['Bachelor’s in digital project management — Ynov', 'MindCare project, team of two.'],
-  ['AIS professional title — Lycée Parc des Loges', 'Secure Infrastructure Administrator.'],
+  ['AIS professional title — GRETA METEHOR Paris', 'Secure Infrastructure Administrator.'],
   ['IT support — Hexafret', 'User support in the User Environment team.'],
   ['BTS SIO (infrastructure track) — Lycée Parc des Loges', 'Two-year IT degree: systems, networks and infrastructure solutions.'],
   ['Internship — O’Meals website', 'A restaurant’s online shop in HTML, CSS and JavaScript.'],

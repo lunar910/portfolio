@@ -285,11 +285,11 @@ export const TIMELINE = [
   { when: '2025 → AUJ.', label: 'Assistant coordinateur — Hexafret', kind: 'ALTERNANCE', note: 'Pôle informatique, service Environnement Utilisateurs : migration GLPI, renouvellement des tablettes, facturation, numérique responsable.' },
   { when: '10/2026', label: 'Lancement de Nox & Pico', kind: 'PERSO', note: 'Chaîne TikTok en pixel art, avec un collaborateur.' },
   { when: '2025 → 2026', label: 'Bachelor Chef de projet digital — Ynov', kind: 'FORMATION', note: 'Projet MindCare en binôme.' },
-  { when: '2024 → 2025', label: 'Titre pro AIS — Lycée Parc des Loges', kind: 'FORMATION', note: 'Administrateur d’Infrastructures Sécurisées.' },
+  { when: '2024 → 2025', label: 'Titre pro AIS — GRETA METEHOR Paris', kind: 'FORMATION', note: 'Administrateur d’Infrastructures Sécurisées.' },
   { when: '2023 → 2025', label: 'Support informatique — Hexafret', kind: 'ALTERNANCE', note: 'Support utilisateurs au service Environnement Utilisateurs.' },
   { when: '2022 → 2024', label: 'BTS SIO option SISR — Lycée Parc des Loges', kind: 'FORMATION', note: 'Services informatiques aux organisations, solutions d’infrastructure, systèmes et réseaux.' },
   { when: '2023', label: 'Stage — site O’Meals', kind: 'STAGE', note: 'Site marchand d’un restaurant en HTML, CSS et JavaScript.' },
-  { when: '2019 → 2022', label: 'Bac pro Systèmes numériques — Lycée Georges Brassens', kind: 'FORMATION', note: 'Option C : réseaux informatiques et systèmes communicants.' },
+  { when: '2018 → 2022', label: 'Bac pro Systèmes numériques — Lycée Georges Brassens', kind: 'FORMATION', note: 'Option C : réseaux informatiques et systèmes communicants.' },
 ]
 
 // cmd : nom court de la commande dans la roue de contact (façon menu de combat)
