@@ -167,6 +167,14 @@ const QUEST_EN = {
     mission: ['Guide Push / Pull sessions: weights, rest timers, alert on the watch.', 'Show each exercise as an animation and the working muscles in 3D.', 'Count what I eat.'],
     results: ['An app I actually use', 'Public code on GitHub'],
   },
+  rayneo: {
+    name: 'RAYNEO iO GLASSES', date: 'In preparation', client: 'Personal project', role: 'Idea · Widget design',
+    summary: 'My own widgets on my RayNeo iO smart glasses.',
+    context: 'I use RayNeo iO glasses. I want to add widgets built around my daily life as soon as the official development kit is available.',
+    mission: ['Workout: sets left, rest timer, set confirmed by voice (weight and reps) and saved in La Grotte.', 'Cardio for every sport.', 'Next RER train: starts on its own when I leave home or work, with the travel time, not on weekends.', 'Also: hydration, evening recap, “what’s this song?”.'],
+    results: ['Widgets chosen and mocked up', 'Waiting for the official development kit'],
+    stack: ['RayNeo iO', 'Mockups', 'AI'],
+  },
   noxpico: {
     client: 'Personal project — TikTok, with a collaborator', role: 'Co-creator',
     summary: 'A pixel-art TikTok channel.',

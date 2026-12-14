@@ -78,7 +78,7 @@ export function useMidnight() {
   return on
 }
 
-const BURST = ['8 PROJETS', '15 COMPÉTENCES', '9 LIVRABLES', 'ESGI', '1 ALTERNANCE', 'GLPI', 'SUPPORT', 'IA']
+const BURST = ['9 PROJETS', '15 COMPÉTENCES', '9 LIVRABLES', 'ESGI', '1 ALTERNANCE', 'GLPI', 'SUPPORT', 'IA']
 
 // Animation plein écran "attaque générale"
 export function AllOutAttack({ show, onClose, items = BURST }) {

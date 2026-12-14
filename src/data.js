@@ -258,6 +258,21 @@ export const QUESTS = [
     live: '', source: 'https://github.com/lunar910/la-grotte', hue: 3,
   },
   {
+    id: 'rayneo', name: 'LUNETTES RAYNEO iO', status: 'IN PROGRESS', date: 'En préparation', client: 'Projet perso',
+    role: 'Idée · Conception des widgets',
+    summary: 'Mes propres widgets sur mes lunettes connectées RayNeo iO.',
+    context: 'J’utilise des lunettes RayNeo iO. Je veux y ajouter des widgets pensés pour mon quotidien, dès que le kit de développement officiel sera disponible.',
+    mission: [
+      'Muscu : séries restantes, temps de récup, série validée à la voix (poids et répétitions) et enregistrée dans La Grotte.',
+      'Cardio pour tous les sports.',
+      'Prochain RER : se lance tout seul quand je pars de chez moi ou du travail, avec le temps de trajet, pas le week-end.',
+      'Et aussi : hydratation, bilan du soir, « quelle est cette musique ? ».',
+    ],
+    results: ['Widgets choisis et maquettés', 'En attente du kit de développement officiel'],
+    stack: ['RayNeo iO', 'Maquettes', 'IA'],
+    live: '', source: '', hue: 2,
+  },
+  {
     id: 'noxpico', name: 'NOX & PICO', status: 'IN PROGRESS', date: 'Oct. 2026', client: 'Projet perso — TikTok, avec un collaborateur',
     role: 'Co-créateur',
     summary: 'Une chaîne TikTok en pixel art.',
