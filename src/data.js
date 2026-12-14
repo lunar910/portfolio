@@ -270,7 +270,7 @@ export const QUESTS = [
     ],
     results: ['Architecture et fonctions définies', 'Widgets maquettés', 'Bague pas encore achetée, app Android à développer'],
     stack: ['RayNeo iO', 'Android · Kotlin', 'Bluetooth', 'IA'],
-    live: '', source: '', hue: 2,
+    live: '', source: 'https://github.com/lunar910/rayneo-io-ring', hue: 2,
   },
   {
     id: 'noxpico', name: 'NOX & PICO', status: 'IN PROGRESS', date: 'Oct. 2026', client: 'Projet perso — TikTok, avec un collaborateur',
