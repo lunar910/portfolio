@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8" />
+<title>Image de partage — Killian Moreau</title>
+<!-- Gabarit de l'image de partage (1200 × 630). Régénérer : npx playwright screenshot --viewport-size=1200,630 scripts/og.html public/og.png -->
+<style>
+@font-face { font-family: Anton; src: url(../node_modules/@fontsource/anton/files/anton-latin-400-normal.woff2) format('woff2'); }
+@font-face { font-family: Barlow; font-weight: 700; src: url(../node_modules/@fontsource/barlow-semi-condensed/files/barlow-semi-condensed-latin-700-normal.woff2) format('woff2'); }
+@font-face { font-family: Barlow; font-weight: 800; font-style: italic; src: url(../node_modules/@fontsource/barlow-semi-condensed/files/barlow-semi-condensed-latin-800-italic.woff2) format('woff2'); }
+@font-face { font-family: Serif; src: url(../node_modules/@fontsource/dm-serif-display/files/dm-serif-display-latin-400-normal.woff2) format('woff2'); }
+* { box-sizing: border-box; margin: 0; }
+html, body { width: 1200px; height: 630px; overflow: hidden; }
+body { position: relative; background: #e6181e; color: #fff; font-family: Barlow, sans-serif; font-weight: 700; }
+.burst { position: absolute; left: 380px; top: 330px; width: 2600px; height: 2600px; transform: translate(-50%, -50%) rotate(4deg);
+  background: repeating-conic-gradient(from 0deg, #e6181e 0deg 9deg, #78080c 9deg 18deg); opacity: .6; }
+.dots { position: absolute; right: 0; bottom: 0; width: 640px; height: 340px; opacity: .6;
+  background-image: radial-gradient(rgb(11 11 11 / .35) 1.6px, transparent 2px); background-size: 11px 11px; }
+.tag { position: absolute; left: 78px; top: 58px; transform: skewX(-12deg); background: #fff; color: #0b0b0b; padding: 6px 14px;
+  font-style: italic; font-weight: 800; font-size: 20px; letter-spacing: .02em; box-shadow: 4px 4px 0 #0b0b0b; }
+.tag span { display: inline-block; transform: skewX(12deg); }
+.panel { position: absolute; left: 70px; top: 112px; width: 640px; padding: 22px 28px 24px; background: #0b0b0b; transform: rotate(-1deg); box-shadow: 12px 12px 0 #fff; }
+.row { display: flex; align-items: flex-end; gap: 3px; height: 128px; }
+.row + .row { margin-top: 10px; }
+.l { display: inline-block; padding: .1em .12em 0; line-height: 1; font-size: 104px; }
+.A { font-family: Anton; } .S { font-family: Serif; }
+.h { background: #e6181e; color: #fff; } .p { background: #fff; color: #0b0b0b; } .i { background: #0b0b0b; color: #fff; outline: 2px solid #fff; outline-offset: -6px; } .hi { background: #e6181e; color: #0b0b0b; }
+.sub { margin-top: 16px; font-size: 24px; line-height: 1.2; }
+.sub b { color: #e6181e; }
+.card { position: absolute; right: 70px; top: 146px; width: 372px; padding: 26px 24px 22px; background: #fff; color: #0b0b0b; transform: rotate(2deg); box-shadow: 10px 10px 0 #0b0b0b; }
+.card .lab { position: absolute; left: 16px; top: -14px; background: #0b0b0b; color: #fff; font-family: Anton; font-size: 18px; padding: 0 8px; }
+.card dl { display: grid; grid-template-columns: 78px 1fr; gap: 8px 12px; font-size: 19px; line-height: 1.25; }
+.card dt { font-family: Anton; color: #e6181e; font-size: 18px; letter-spacing: .02em; padding-top: 1px; }
+.cta { margin-top: 18px; background: #e6181e; color: #fff; font-family: Anton; font-size: 23px; white-space: nowrap; letter-spacing: .03em; padding: 6px 12px; clip-path: polygon(0 0, 100% 0, 97% 100%, 0 100%); }
+.band { position: absolute; left: -40px; right: -40px; top: 538px; transform: rotate(-1.5deg); background: #fff; color: #0b0b0b; border-top: 5px solid #0b0b0b; border-bottom: 5px solid #0b0b0b;
+  font-family: Anton; font-size: 34px; line-height: 1; padding: 8px 0; white-space: nowrap; }
+.band i { font-style: normal; color: #e6181e; margin: 0 22px; }
+.star { position: absolute; }
+</style>
+</head>
+<body>
+<div class="burst"></div>
+<div class="dots"></div>
+<svg class="star" style="left:40px;top:440px" width="40" height="40" viewBox="0 0 24 24"><path d="M12 1.5l2.9 7.1 7.6.4-5.9 4.8 2 7.4L12 17.1l-6.6 4.1 2-7.4L1.5 9l7.6-.4z" fill="#fff"/></svg>
+<svg class="star" style="left:1080px;top:52px" width="54" height="54" viewBox="0 0 24 24"><path d="M12 1.5l2.9 7.1 7.6.4-5.9 4.8 2 7.4L12 17.1l-6.6 4.1 2-7.4L1.5 9l7.6-.4z" fill="#fff"/></svg>
+<svg class="star" style="left:745px;top:470px" width="34" height="34" viewBox="0 0 24 24"><path d="M12 1.5l2.9 7.1 7.6.4-5.9 4.8 2 7.4L12 17.1l-6.6 4.1 2-7.4L1.5 9l7.6-.4z" fill="#0b0b0b"/></svg>
+
+<div class="tag"><span>CHEF DE PROJET DIGITAL</span></div>
+
+<div class="panel">
+  <div class="row">
+    <span class="l A p" style="transform:rotate(-4deg)">K</span>
+    <span class="l S i" style="transform:translateY(-6px) rotate(3deg) scale(.92)">I</span>
+    <span class="l A h" style="transform:rotate(2deg) scale(1.04)">L</span>
+    <span class="l S p" style="transform:translateY(-4px) rotate(-3deg)">L</span>
+    <span class="l A i" style="transform:rotate(4deg) scale(.94)">I</span>
+    <span class="l S hi" style="transform:translateY(-8px) rotate(-2deg) scale(1.06)">A</span>
+    <span class="l A p" style="transform:rotate(3deg)">N</span>
+  </div>
+  <div class="row">
+    <span class="l S p" style="transform:rotate(3deg) scale(1.02)">M</span>
+    <span class="l A h" style="transform:translateY(-5px) rotate(-3deg)">O</span>
+    <span class="l A i" style="transform:rotate(-2deg) scale(.94)">R</span>
+    <span class="l S p" style="transform:translateY(-6px) rotate(4deg)">E</span>
+    <span class="l A hi" style="transform:rotate(-4deg) scale(1.04)">A</span>
+    <span class="l S i" style="transform:translateY(-3px) rotate(2deg)">U</span>
+  </div>
+  <p class="sub">Coordination IT · Support · Gestion de projet <b>/</b> ESGI Paris · Mastère MCSI</p>
+</div>
+
+<div class="card">
+  <span class="lab">PORTFOLIO</span>
+  <dl>
+    <dt>STATUT</dt><dd>Alternant chez Hexafret · Mastère à l’ESGI</dd>
+    <dt>OUTILS</dt><dd>GLPI, Jira, Teams, Excel, Claude Code</dd>
+    <dt>À VOIR</dt><dd>Projets, compétences, Fit poste, CV PDF</dd>
+  </dl>
+  <div class="cta">◆ VOIR LE PORTFOLIO · FR / EN</div>
+</div>
+
+<div class="band">GLPI<i>★</i>JIRA<i>★</i>SUPPORT<i>★</i>RÉSEAUX<i>★</i>GESTION DE PROJET<i>★</i>NUMÉRIQUE RESPONSABLE<i>★</i>IA<i>★</i>GLPI<i>★</i>JIRA<i>★</i>SUPPORT</div>
+</body>
+</html>
