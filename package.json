@@ -1,33 +1,23 @@
 {
   "name": "portfolio-killian-moreau",
   "version": "1.0.0",
-  "description": "Portfolio une page de Killian Moreau — DA Manifeste (Persona), React + Tailwind + Framer Motion",
+  "private": true,
   "type": "module",
+  "description": "Portfolio bilingue de Killian Moreau",
   "scripts": {
-    "dev": "vite",
-    "build": "vite build",
-    "build:single": "vite build --mode single",
-    "preview": "vite preview"
+    "build": "node build.mjs",
+    "test": "node build.mjs && node --test tests/site.test.mjs tests/contact.test.mjs",
+    "test:ui": "node build.mjs && node tests/browser.mjs",
+    "cv": "node print.mjs && node build.mjs",
+    "posters": "node posters.mjs && node build.mjs",
+    "social": "node build.mjs && node social.mjs && node build.mjs",
+    "contact": "node contact.mjs && node build.mjs"
   },
-  "license": "UNLICENSED",
-  "dependencies": {
-    "@fontsource/anton": "^5.3.1",
-    "@fontsource/barlow-semi-condensed": "^5.3.1",
-    "@fontsource/dm-serif-display": "^5.3.1",
-    "@fontsource/space-mono": "^5.3.1",
-    "framer-motion": "^11.18.2",
-    "jspdf": "^2.5.2",
-    "qrcode-generator": "^1.4.4",
-    "react": "^18.3.1",
-    "react-dom": "^18.3.1"
+  "engines": {
+    "node": ">=20"
   },
   "devDependencies": {
-    "@vitejs/plugin-react": "^4.7.0",
-    "autoprefixer": "^10.7.1",
-    "postcss": "^8.5.35",
-    "tailwindcss": "^3.4.19",
-    "vite": "^5.4.21",
-    "vite-plugin-singlefile": "^2.3.4"
-  },
-  "private": true
+    "playwright-core": "1.66.0",
+    "qrcode-generator": "1.4.4"
+  }
 }
